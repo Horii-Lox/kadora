@@ -1,0 +1,10 @@
+mydb=# SELECT * FROM users;
+ id |  name  |       email        | age |         created_at                    
+----+--------+--------------------+-----+----------------------------
+  1 | Taro   | taro@example.com   |  25 | 2026-11-30 01:11:41.486004
+  2 | Hanako | hanako@example.com |  30 | 2026-11-30 01:11:41.486004
+  3 | Jiro   | jiro@example.com   |  22 | 2026-11-30 01:11:41.486004
+(3 �s)
+
+C:\Users\chan_>psql --version
+psql (PostgreSQL) 18.7
