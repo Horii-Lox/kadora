@@ -1,3 +1,3 @@
-CREATE INDEX idx_users_email ON users(email);
+CREATE UNIQUE INDEX idx_users_email ON users(email);
 
-SELECT * FROM users WHERE email = 'milly@example.com';
+EXPLAIN SELECT * FROM users WHERE email = 'milly@example.com';
